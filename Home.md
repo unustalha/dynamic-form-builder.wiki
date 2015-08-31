@@ -1,5 +1,5 @@
 # Dynamic Form Builder
-## This will create html form, javascript validation and php code that will get details and send it to you in email.
+This will create html form, javascript validation and php code that will get details and send it to you in email.
 
 * Enter form fields
 * Define input types, require/not require, is email, is numeric etc.
